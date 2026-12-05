@@ -8,7 +8,7 @@ import CapsulePromotionCard from "./components/CapsulePromotionCard";
 const pacotes = [
   {
     nome: "Canastra Clássico",
-    descricao: "Café 100% Arábica - Tipo Especial acima de 80 pontos SCA. Torra escura intensidade 8 e moagem médio-fina, ideal para coador. Encorpado com notas caramelizadas e achocolatadas.",
+    descricao: "Café 100% Arábica - Tipo Especial, 84 pontos SCA. Torra escura intensidade 8 e moagem médio-fina, ideal para coador. Encorpado com notas caramelizadas e achocolatadas.",
     imagem: "/cafe-classico.png",
     notas: { docura: 3, acidez: 3, corpo: 5, amargor: 4 },
     opcoes: [
@@ -21,7 +21,7 @@ const pacotes = [
   },
   {
     nome: "Canastra Suave",
-    descricao: "Café 100% Arábica - Tipo Especial acima de 80 pontos SCA. Torra média intensidade 7 e moagem médio-fina, ideal para coador. Encorpado com notas achocolatadas e finalização cítrica.",
+    descricao: "Café 100% Arábica - Tipo Especial, 84 pontos SCA. Torra média intensidade 7 e moagem médio-fina, ideal para coador. Encorpado com notas achocolatadas e finalização cítrica.",
     imagem: "/cafe-suave.png",
     notas: { docura: 3, acidez: 2, corpo: 4, amargor: 3 },
     opcoes: [
@@ -34,7 +34,7 @@ const pacotes = [
   },
   {
     nome: "Canastra Canela",
-    descricao: "Café 100% Arábica - Tipo Especial acima de 80 pontos SCA. Torra escura intensidade 7. Encorpado com notas caramelizadas e adicionado com canela natural.",
+    descricao: "Café 100% Arábica - Tipo Especial, 84 pontos SCA. Torra escura intensidade 7. Encorpado com notas caramelizadas e adicionado com canela natural.",
     imagem: "/cafe-canela.png",
     notas: { docura: 3, acidez: 3, corpo: 4, amargor: 3 },
     opcoes: [
@@ -51,32 +51,6 @@ const pacotes = [
       { tipo: "Em Grãos", peso: "250g", preco: "R$32,70" },
     ],
   },
-  {
-    nome: "Néctar de Minas Gourmet",
-    descricao: "Café 100% Arábica Gourmet - 75 pontos SCA. Torra escura intensidade 8 e moagem média para coador. Encorpado com notas caramelizadas e achocolatadas.",
-    imagem: "/nectar-de-minas.png",
-    notas: { docura: 2, acidez: 3, corpo: 5, amargor: 5 },
-    opcoes: [
-      { tipo: "Moído", peso: "500g", preco: "R$39,70" },
-      { tipo: "Em Grãos", peso: "1kg", preco: "R$88,70" },
-      { tipo: "Kit 10 unidades", peso: "500g", preco: "R$357,00", precoUnitario: "R$35,70/unid." },
-    ],
-  },
-  {
-    nome: "Néctar de Minas Blend Arábica com Robusta",
-    descricao: "Blend especial de café Arábica com Robusta. Encorpado, com notas intensas, amargor equilibrado e crema marcante. Ideal para espresso e máquinas automáticas.",
-    imagem: "/nectar-de-minas.png",
-    notas: { docura: 2, acidez: 2, corpo: 5, amargor: 5 },
-    opcoes: [
-      { tipo: "Em Grãos", peso: "1kg", preco: "R$79,70" },
-    ],
-  },
-  {
-    nome: "Moedor Café Canastra",
-    descricao: "Moedor elétrico profissional. Moagem na hora para garantir o máximo de frescor e aroma no seu café.",
-    imagem: "/moedor.png",
-    opcoes: [],
-  },
 ];
 
 const produtos = [
@@ -87,7 +61,7 @@ const produtos = [
     produtos: [
       {
         nome: "Drip Coffee Canastra Suave",
-        descricao: "Café 100% Arábica - Tipo Especial acima de 80 pontos SCA em sachês individuais. Torra média intensidade 7 e moagem médio-fina. Encorpado com notas achocolatadas e finalização cítrica.",
+        descricao: "Café 100% Arábica - Tipo Especial, 84 pontos SCA em sachês individuais. Torra média intensidade 7 e moagem médio-fina. Encorpado com notas achocolatadas e finalização cítrica.",
         imagem: "/drip-coffee.png",
         notas: { docura: 3, acidez: 3, corpo: 4, amargor: 3 },
         opcoes: [
@@ -96,7 +70,7 @@ const produtos = [
       },
       {
         nome: "Cápsula Canastra Clássico",
-        descricao: "Café 100% Arábica - Tipo Especial acima de 80 pontos SCA em cápsulas e compatível com sistema Nespresso. Torra escura intensidade 8 e moagem médio-fina. Encorpado com notas caramelizadas e achocolatadas.",
+        descricao: "Café 100% Arábica - Tipo Especial, 84 pontos SCA em cápsulas e compatível com sistema Nespresso. Torra escura intensidade 8 e moagem médio-fina. Encorpado com notas caramelizadas e achocolatadas.",
         imagem: "/capsula-classico-canastra.png",
         notas: { docura: 3, acidez: 3, corpo: 4, amargor: 4 },
         opcoes: [
@@ -105,7 +79,7 @@ const produtos = [
       },
       {
         nome: "Cápsula Canastra Canela",
-        descricao: "Café 100% Arábica - Tipo Especial acima de 80 pontos SCA em cápsulas e compatível com sistema Nespresso. Torra escura intensidade 7. Encorpado com notas caramelizadas e adicionado com canela natural.",
+        descricao: "Café 100% Arábica - Tipo Especial, 84 pontos SCA em cápsulas e compatível com sistema Nespresso. Torra escura intensidade 7. Encorpado com notas caramelizadas e adicionado com canela natural.",
         imagem: "/capsula-canela-canastra.png",
         notas: { docura: 3, acidez: 3, corpo: 4, amargor: 3 },
         opcoes: [
@@ -120,7 +94,7 @@ const produtos = [
     produtos: [
       {
         nome: "Granel Canastra Suave",
-        descricao: "Café 100% Arábica Especial, Pontuação 80. Torra média, encorpado com notas achocolatadas e finalização cítrica.",
+        descricao: "Café 100% Arábica Especial, 84 pontos SCA. O mesmo café do pacote de 1 kg. Torra média, encorpado com notas achocolatadas e finalização cítrica.",
         imagem: "/Granel Canastra.png",
         opcoes: [
           { tipo: "Canastra Suave", peso: "2kg em grãos", preco: "R$169,70" },
@@ -128,15 +102,47 @@ const produtos = [
       },
       {
         nome: "Granel Canastra Clássico",
-        descricao: "Café 100% Arábica Especial, Pontuação 80. Torra escura, encorpado com notas caramelizadas e achocolatadas.",
+        descricao: "Café 100% Arábica Especial, 84 pontos SCA. O mesmo café do pacote de 1 kg. Torra escura, encorpado com notas caramelizadas e achocolatadas.",
         imagem: "/Granel Canastra.png",
         opcoes: [
           { tipo: "Canastra Clássico", peso: "2kg em grãos", preco: "R$169,70" },
         ],
       },
       {
+        nome: "Moedor Café Canastra",
+        descricao: "Moedor elétrico profissional. Moagem na hora para garantir o máximo de frescor e aroma no seu café.",
+        imagem: "/moedor.png",
+        opcoes: [],
+      },
+    ],
+  },
+  // LINHA NÉCTAR DE MINAS: outra linha, separada da Canastra (decisão N29)
+  {
+    secao: "Linha Néctar de Minas",
+    produtos: [
+      {
+        nome: "Néctar de Minas Gourmet",
+        descricao: "Café 100% Arábica Gourmet - 75 pontos SCA. Torra escura intensidade 8 e moagem média para coador. Encorpado com notas caramelizadas e achocolatadas.",
+        imagem: "/nectar-de-minas.png",
+        notas: { docura: 2, acidez: 3, corpo: 5, amargor: 5 },
+        opcoes: [
+          { tipo: "Moído", peso: "500g", preco: "R$39,70" },
+          { tipo: "Em Grãos", peso: "1kg", preco: "R$88,70" },
+          { tipo: "Kit 10 unidades", peso: "500g", preco: "R$357,00", precoUnitario: "R$35,70/unid." },
+        ],
+      },
+      {
+        nome: "Néctar de Minas Blend Arábica com Robusta",
+        descricao: "Blend de café Arábica com Robusta. Encorpado, com notas intensas, amargor equilibrado e crema marcante. Ideal para espresso e máquinas automáticas.",
+        imagem: "/nectar-de-minas.png",
+        notas: { docura: 2, acidez: 2, corpo: 5, amargor: 5 },
+        opcoes: [
+          { tipo: "Em Grãos", peso: "1kg", preco: "R$79,70" },
+        ],
+      },
+      {
         nome: "Granel Néctar de Minas Espresso",
-        descricao: "Blend especial para espresso. Encorpado com crema marcante e amargor equilibrado.",
+        descricao: "Blend para espresso. Encorpado com crema marcante e amargor equilibrado.",
         imagem: "/nectar-de-minas.png",
         opcoes: [
           { tipo: "Néctar de Minas Espresso", peso: "2kg em grãos", preco: "R$166,70" },
@@ -310,7 +316,7 @@ function precoComDesconto(preco: string, desconto: number) {
   return `R$${d.toFixed(2).replace('.', ',')}`;
 }
 
-function SecaoProdutos({ secao, produtos }: { secao: string; produtos: any[] }) {
+function SecaoProdutos({ secao, produtos, nota }: { secao: string; produtos: any[]; nota?: string }) {
   return (
     <section className="mb-16">
       <motion.h2
@@ -322,6 +328,9 @@ function SecaoProdutos({ secao, produtos }: { secao: string; produtos: any[] }) 
       >
         {secao}
       </motion.h2>
+      {nota && (
+        <p className="-mt-4 mb-8 px-2 text-sm md:text-base text-gray-700 leading-snug">{nota}</p>
+      )}
       <div className="flex flex-col gap-10">
         {produtos.map((prod: any, idx: number) => {
           const isMicrolote = prod.nome.toLowerCase().includes('microlote');
@@ -417,10 +426,26 @@ export default function Home() {
       {/* <PromotionCard /> */}
       {/* <CapsulePromotionCard /> */}
 
+      {/* Condições do atacado (política B2B) */}
+      <section className="bg-white rounded-2xl border border-amber-200 shadow-sm p-4 md:p-6 mb-10 font-sans w-full">
+        <h2 className="text-lg md:text-xl font-bold text-gray-900 mb-3 font-sans">Condições do atacado</h2>
+        <ul className="flex flex-col gap-2 text-sm md:text-base text-gray-700 leading-snug">
+          <li><strong className="text-gray-900">Primeiro pedido a partir de R$ 500</strong>, misturando os cafés como quiser. Na recompra não há pedido mínimo.</li>
+          <li><strong className="text-gray-900">Frete a partir de R$ 55</strong>, calculado pelo João conforme a região e o volume do pedido. Em Uberlândia: R$ 15, sem pedido mínimo.</li>
+          <li><strong className="text-gray-900">Pagamento:</strong> PIX, cartão em até 2x sem juros ou boleto à vista.</li>
+          <li><strong className="text-gray-900">Para quem vai comercializar o café</strong> (revender ou servir), com CNPJ ou MEI. Brinde de empresa pode ser no CPF.</li>
+        </ul>
+      </section>
+
       {/* Seções únicas */}
       <SecaoProdutos secao="Pacotes" produtos={produtos[0].produtos} />
       <SecaoProdutos secao="Displays" produtos={produtos[1].produtos} />
       <SecaoProdutos secao="Graneis" produtos={produtos[2].produtos} />
+      <SecaoProdutos
+        secao="Linha Néctar de Minas"
+        produtos={produtos[3].produtos}
+        nota="Outra linha, mais em conta. Não é o café especial de 84 pontos da linha Canastra."
+      />
       {/* Benefícios */}
       <section className="bg-gray-50 rounded-2xl p-2.5 md:p-4 mb-6 md:mb-8 font-sans w-full">
         <h2 className="text-lg md:text-xl font-bold text-gray-900 mb-3 md:mb-4 text-center font-sans break-words w-full">Por que Café Canastra?</h2>
