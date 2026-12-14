@@ -14,9 +14,9 @@ const pacotes = [
     opcoes: [
       { tipo: "Moído", peso: "250g", preco: "R$28,70" },
       { tipo: "Moído", peso: "500g", preco: "R$52,70" },
-      { tipo: "Em Grãos", peso: "250g", preco: "R$31,70" },
-      { tipo: "Em Grãos", peso: "500g", preco: "R$54,70" },
-      { tipo: "Em Grãos", peso: "1kg", preco: "R$97,70" },
+      { tipo: "Em Grãos", peso: "250g", preco: "R$31,70", detalhe: "Peneira 16 UP · foco em espresso" },
+      { tipo: "Em Grãos", peso: "500g", preco: "R$54,70", detalhe: "Peneira 16 UP · foco em espresso" },
+      { tipo: "Em Grãos", peso: "1kg", preco: "R$97,70", detalhe: "Peneira 16 UP · foco em espresso" },
     ],
   },
   {
@@ -27,9 +27,9 @@ const pacotes = [
     opcoes: [
       { tipo: "Moído", peso: "250g", preco: "R$28,70" },
       { tipo: "Moído", peso: "500g", preco: "R$52,70" },
-      { tipo: "Em Grãos", peso: "250g", preco: "R$31,70" },
-      { tipo: "Em Grãos", peso: "500g", preco: "R$54,70" },
-      { tipo: "Em Grãos", peso: "1kg", preco: "R$97,70" },
+      { tipo: "Em Grãos", peso: "250g", preco: "R$31,70", detalhe: "Peneira 16 UP · foco em espresso" },
+      { tipo: "Em Grãos", peso: "500g", preco: "R$54,70", detalhe: "Peneira 16 UP · foco em espresso" },
+      { tipo: "Em Grãos", peso: "1kg", preco: "R$97,70", detalhe: "Peneira 16 UP · foco em espresso" },
     ],
   },
   {
@@ -94,7 +94,7 @@ const produtos = [
     produtos: [
       {
         nome: "Granel Canastra Suave",
-        descricao: "Café 100% Arábica Especial, 84 pontos SCA. O mesmo café do pacote de 1 kg. Torra média, encorpado com notas achocolatadas e finalização cítrica.",
+        descricao: "Café 100% Arábica Especial, 84 pontos SCA. Peneira 14/15, feito para moer na hora para o cliente levar. Torra média, encorpado com notas achocolatadas e finalização cítrica.",
         imagem: "/Granel Canastra.png",
         opcoes: [
           { tipo: "Canastra Suave", peso: "2kg em grãos", preco: "R$169,70" },
@@ -102,7 +102,7 @@ const produtos = [
       },
       {
         nome: "Granel Canastra Clássico",
-        descricao: "Café 100% Arábica Especial, 84 pontos SCA. O mesmo café do pacote de 1 kg. Torra escura, encorpado com notas caramelizadas e achocolatadas.",
+        descricao: "Café 100% Arábica Especial, 84 pontos SCA. Peneira 14/15, feito para moer na hora para o cliente levar. Torra escura, encorpado com notas caramelizadas e achocolatadas.",
         imagem: "/Granel Canastra.png",
         opcoes: [
           { tipo: "Canastra Clássico", peso: "2kg em grãos", preco: "R$169,70" },
@@ -392,6 +392,7 @@ function SecaoProdutos({ secao, produtos, nota }: { secao: string; produtos: any
                     <div key={i} className="flex items-center justify-between rounded-xl px-2 md:px-4 py-2 shadow-sm border w-full max-w-full bg-white border-gray-100">
                       <span className="text-gray-700 break-words text-sm md:text-base text-left">
                         {`${op.tipo ? op.tipo : ''}${op.tipo && op.peso ? ' ' : ''}${op.peso ? op.peso : ''}`.trim()}
+                        {op.detalhe && <span className="block text-xs text-amber-700 font-medium">{op.detalhe}</span>}
                       </span>
                       <div className="flex flex-col items-end shrink-0 ml-2">
                         <span className="text-amber-600 font-bold text-base md:text-lg text-right" style={{ letterSpacing: 1 }}>{op.preco}</span>
